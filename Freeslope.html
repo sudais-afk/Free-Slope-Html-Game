@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en-us">
+  <head>
+    <meta charset="utf-8" />
+    <meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+    <title>Play Slope On Sz Games</title>
+    <script>
+      if ("serviceWorker" in navigator) {
+        navigator.serviceWorker.register("https://sz-games.github.io/service-worker.js");
+      }
+    </script>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="style.css" />
+    <script src="TemplateData/UnityProgress.js"></script>
+    <script src="Build/UnityLoader.js"></script>
+    <script>
+      var unityInstance = UnityLoader.instantiate("unityContainer", "Build/Slope.json", { onProgress: UnityProgress });
+    </script>
+  </head>
+  <body style="width: 100%; height: 100%; margin: 0;">
+    <div id="unityContainer" style="width: 100%; height: 100%; margin: 0px; background: #000000;"></div>
+    <!-- Other game related HTML elements, such as descriptions or links can be here -->
+  </body>
+</html>
